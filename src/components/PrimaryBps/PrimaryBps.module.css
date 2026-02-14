@@ -1,0 +1,13 @@
+.banner {
+  margin-top: 7rem;
+  padding-bottom: 3rem;
+  background: linear-gradient(180deg, #ffffff 0%, #92e5f7 100%);
+  border-radius: 0 0 25% 25%;
+}
+
+@media (max-width: 768px) {
+  .banner {
+    margin-top: 10rem;
+    border-radius: 0;
+  }
+}
